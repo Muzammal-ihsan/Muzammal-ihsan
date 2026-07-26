@@ -79,4 +79,5 @@ I build intelligent agents, LLM-powered applications, and business automation wo
 
 ![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)
 
-](mailto:muzammalihsan10@gmail
+(mailto:muzammalihsan10@gmail.com)
+]
